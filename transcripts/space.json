@@ -1,0 +1,9 @@
+{
+  "description": "A complete playable browser soccer game with two teams, goals, score and a match clock, built as an entry for the make.fun soccer game bounty.",
+  "entry": "index.html",
+  "managedCronJobs": [],
+  "name": "Soccer Game — make.fun bounty entry",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "soccer-game-make-fun-bounty-entry"
+}
