@@ -1,0 +1,48 @@
+BLUE
+0 – 0
+RED
+00:00
+[button: ❙❙] [button: ♫] [button: ↻]
+GOAL!
+# BLUE v RED
+You are Blue, attacking right. Beat the AI before the clock hits 90:00.
+Match length
+[button: 1 min] [button: 2 min] [button: 3 min]
+Opponent
+[button: Amateur] [button: Pro] [button: Legend]
+[button: KICK OFF]
+W A S D / ↑↓←→
+Move (ring = your player)
+X
+Pass · tackle when defending
+Space hold
+Charge shot, release to fire · slide tackle when defending
+Shift
+Sprint (with pass = through ball)
+Q
+Switch player
+P
+Pause
+[hidden] # PAUSED
+[hidden] Blue 0 – 0 Red
+[hidden] [button: RESUME] [button: Restart match] [button: Back to menu]
+[hidden] # FULL TIME
+[hidden] 0 – 0
+[hidden] It's a draw.
+[hidden] 0
+[hidden] Shots
+[hidden] 0
+[hidden] 0
+[hidden] On target
+[hidden] 0
+[hidden] 50%
+[hidden] Possession
+[hidden] 50%
+[hidden] [button: PLAY AGAIN] [button: Change match]
+WASD move
+X pass / tackle
+Space hold = shoot
+Shift sprint
+Q switch player
+P pause
+[hidden] [button: SWITCH] [button: SPRINT] [button: PASS] [button: SHOOT]
